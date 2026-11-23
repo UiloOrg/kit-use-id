@@ -47,5 +47,15 @@
   "publishConfig": {
     "registry": "http://localhost:4873",
     "access": "restricted"
+  },
+  "uilo": {
+    "titles": {
+      "zh-CN": "唯一 ID",
+      "en-US": "Unique ID"
+    }
+  },
+  "dependencies": {
+    "@uilo/kit-tokens": "^0.1.1",
+    "@uilo/kit-style": "^0.1.0"
   }
 }
