@@ -1,5 +1,7 @@
 # @uilo/kit-use-id
 
+简体中文 | [English](https://github.com/UiloOrg/kit-use-id/blob/main/README.en.md)
+
 为组件生成稳定、可读、可用于 `label` / `aria-*` 关联的 id。
 
 ## 安装

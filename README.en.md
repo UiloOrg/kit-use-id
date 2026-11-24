@@ -1,5 +1,7 @@
 # @uilo/kit-use-id
 
+[简体中文](https://github.com/UiloOrg/kit-use-id/blob/main/README.md) | English
+
 Generates stable, readable ids for `label` / `aria-*` associations.
 
 ## Install
