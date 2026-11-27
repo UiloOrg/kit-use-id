@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-use-id/blob/main/README.
 
 Generates stable, readable ids for `label` / `aria-*` associations.
 
+- Documentation: [uilo.dev/components/kit-use-id](https://uilo.dev/components/kit-use-id)
+
 ## Install
 
 ```bash

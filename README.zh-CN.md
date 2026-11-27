@@ -4,6 +4,8 @@
 
 为组件生成稳定、可读、可用于 `label` / `aria-*` 关联的 id。
 
+- 文档：[uilo.dev/zh-CN/components/kit-use-id](https://uilo.dev/zh-CN/components/kit-use-id)
+
 ## 安装
 
 ```bash
