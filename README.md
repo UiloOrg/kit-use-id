@@ -1,10 +1,15 @@
-# @uilo/kit-use-id
+# Unique ID @uilo/kit-use-id
 
 English | [简体中文](https://github.com/UiloOrg/kit-use-id/blob/main/README.zh-CN.md)
 
+> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
+
 Generates stable, readable ids for `label` / `aria-*` associations.
 
-- Documentation: [uilo.dev/components/kit-use-id](https://uilo.dev/components/kit-use-id)
+- Category：Composables
+- Since：0.1.1
+- Repository：[UiloOrg/kit-use-id](https://github.com/UiloOrg/kit-use-id)
+- Documentation：[uilo.dev/components/kit-use-id](https://uilo.dev/components/kit-use-id)
 
 ## Install
 
@@ -24,3 +29,19 @@ const fieldId = useId('field'); // field-2
 - Stable within a component instance; does not change on re-render.
 - Default prefix is `uilo`; a custom prefix can be passed.
 - Requires Vue 3.5+; no extra runtime dependency.
+
+## API
+
+### Functions
+
+#### `useId`
+
+```ts
+useId(prefix?: string): string
+```
+
+| Parameter | Type     | Default  | Description |
+| --------- | -------- | -------- | ----------- |
+| `prefix?` | `string` | `'uilo'` | —           |
+
+**Returns**：`string`
