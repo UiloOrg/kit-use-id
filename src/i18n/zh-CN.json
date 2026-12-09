@@ -1,0 +1,4 @@
+{
+  "meta.title": "唯一 ID",
+  "meta.description": "为组件生成稳定、可读、可用于 `label` / `aria-*` 关联的 id。"
+}

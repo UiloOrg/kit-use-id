@@ -1,0 +1,4 @@
+{
+  "meta.title": "Unique ID",
+  "meta.description": "Generates stable, readable ids for `label` / `aria-*` associations."
+}
