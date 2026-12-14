@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-use-id/blob/main/README.
 
 Generates stable, readable ids for `label` / `aria-*` associations.
 
-- Category：Composables
-- Since：0.1.1
-- Repository：[UiloOrg/kit-use-id](https://github.com/UiloOrg/kit-use-id)
-- Documentation：[uilo.dev/components/kit-use-id](https://uilo.dev/components/kit-use-id)
+- Category: Hooks
+- Since: 0.1.3
+- Repository: [UiloOrg/kit-use-id](https://github.com/UiloOrg/kit-use-id)
+- Documentation: [uiloorg.github.io/kit/components/kit-use-id](https://uiloorg.github.io/kit/components/kit-use-id)
 
 ## Install
 

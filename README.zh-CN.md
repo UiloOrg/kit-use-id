@@ -14,9 +14,9 @@
 为组件生成稳定、可读、可用于 `label` / `aria-*` 关联的 id。
 
 - 分类：组合式函数
-- 起始版本：0.1.1
+- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-use-id](https://github.com/UiloOrg/kit-use-id)
-- 文档：[uilo.dev/zh-CN/components/kit-use-id](https://uilo.dev/zh-CN/components/kit-use-id)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/kit-use-id](https://uiloorg.github.io/kit/zh-CN/components/kit-use-id)
 
 ## 安装
 
