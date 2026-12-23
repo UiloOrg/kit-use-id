@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-use-id/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 为组件生成稳定、可读、可用于 `label` / `aria-*` 关联的 id。
 
 - 分类：组合式函数
