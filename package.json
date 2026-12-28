@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-use-id",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uilo stable id hook",
   "type": "module",
   "main": "./dist/index.js",
